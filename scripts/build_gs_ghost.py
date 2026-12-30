@@ -33,13 +33,19 @@ def body_rz(u):
     return r, z
 
 def hem_z(phi):
-    """Smooth 4-lobe scallop around 360 deg (phi=0 is front -Y).
-    Front (-Y) silhouette shows the exact 3-point plump zigzag hem from the reference.
+    """Crisp 4-lobe jagged zigzag hem around 360 deg (phi=0 is front -Y).
+    Uses a slightly-rounded triangle wave (acos(0.96*cos(4*phi))) so the front (-Y)
+    silhouette shows three distinct pointed tips with crisp V-notches between them,
+    matching the reference graphic closely while keeping clean normals for the outline.
     """
-    wave = 0.5 * (1.0 - math.cos(4.0 * phi))
-    valley_amp = 0.132
-    front_dip = -0.022 * (0.5 * (1.0 + math.cos(2.0 * phi)))
-    return Z_BASE + 0.022 + front_dip + valley_amp * wave
+    k = 0.96
+    tri = math.acos(k * math.cos(4.0 * phi))
+    t_min = math.acos(k)
+    t_max = math.acos(-k)
+    zigzag = (tri - t_min) / (t_max - t_min)  # 0 at pointed tips, 1 at V-notches
+    valley_amp = 0.175
+    front_dip = -0.032 * (0.5 * (1.0 + math.cos(2.0 * phi)))
+    return Z_BASE + 0.032 + front_dip + valley_amp * zigzag
 
 def surface_point(u, phi):
     r, z_lin = body_rz(u)
@@ -676,7 +682,7 @@ visor_ob.data.materials.append(M_VISOR)
 eyes_ob.data.materials.append(M_EYES)
 
 sol = body_ob.modifiers.new("Outline", 'SOLIDIFY')
-sol.thickness = 0.050
+sol.thickness = 0.048
 sol.offset = 1.0
 sol.use_flip_normals = True
 sol.use_rim = False

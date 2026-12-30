@@ -2,13 +2,13 @@
 
 ![GS Ghost hero render](renders/hero.png)
 
-**GS Ghost** is Johnny Allen's digital mentor mascot — a cel-shaded, rigged 3D game character with a smooth bullet-dome silhouette, bold inverted-hull black outline, a plump three-point zigzag hem, a curved black digital visor, and **10 minimalistic expressions** driven by real glTF/FBX morph targets (shape keys). Built in Blender 5.3.1.
+**GS Ghost** is Johnny Allen's digital mentor mascot — a cel-shaded, rigged 3D game character with a smooth bullet-dome silhouette, bold inverted-hull black outline, a crisp three-point jagged zigzag hem, a curved black digital visor, and **10 minimalistic expressions** driven by real glTF/FBX morph targets (shape keys). Built in Blender 5.3.1.
 
 ## 360° Turntable
 
 ![GS Ghost 360 turntable](renders/turntable_360.gif)
 
-- Smooth 4-second looping video (96 frames @ 24 fps, H.264): [renders/turntable_360.mp4](renders/turntable_360.mp4)
+- Smooth 4-second looping video (72 frames @ 18 fps, H.264): [renders/turntable_360.mp4](renders/turntable_360.mp4)
 - 8 still angles (every 45°, 1024 × 1024): [renders/turntable/](renders/turntable/) ([overview sheet](renders/turntable_sheet.png))
 - Transparent 8-angle 360° sprite sheet (4096 × 512): [sprites/turntable_360_sheet.png](sprites/turntable_360_sheet.png)
 

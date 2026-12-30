@@ -46,15 +46,15 @@
 		{
 			"name":"Hem_BL",
 			"rotation":[
-				-0.9727246761322021,
-				0.12138728052377701,
-				0.12138713151216507,
-				0.1560031622648239
+				-0.9503470063209534,
+				0.15666832029819489,
+				0.15666823089122772,
+				0.2185194492340088
 			],
 			"scale":[
-				0.9999995827674866,
-				0.9999999403953552,
-				0.9999996423721313
+				0.9999998211860657,
+				0.9999998807907104,
+				0.9999999403953552
 			],
 			"translation":[
 				-0.26445794105529785,
@@ -65,15 +65,15 @@
 		{
 			"name":"Hem_BR",
 			"rotation":[
-				-0.9727246761322021,
-				-0.12138728052377701,
-				-0.12138713151216507,
-				0.1560031622648239
+				-0.9503470063209534,
+				-0.15666832029819489,
+				-0.15666823089122772,
+				0.2185194492340088
 			],
 			"scale":[
-				0.9999995827674866,
-				0.9999999403953552,
-				0.9999996423721313
+				0.9999998211860657,
+				0.9999998807907104,
+				0.9999999403953552
 			],
 			"translation":[
 				0.26445794105529785,
@@ -103,15 +103,15 @@
 		{
 			"name":"Hem_FL",
 			"rotation":[
-				0.9669899344444275,
-				-0.16080589592456818,
-				-0.16080613434314728,
-				0.11494918167591095
+				0.9353020787239075,
+				-0.23003114759922028,
+				-0.23003123700618744,
+				0.13921710848808289
 			],
 			"scale":[
-				0.9999996423721313,
 				0.9999998211860657,
-				0.9999995827674866
+				0.9999998211860657,
+				0.9999998807907104
 			],
 			"translation":[
 				-0.26445794105529785,
@@ -122,15 +122,15 @@
 		{
 			"name":"Hem_FR",
 			"rotation":[
-				0.9669899344444275,
-				0.16080589592456818,
-				0.16080613434314728,
-				0.11494918167591095
+				0.9353020787239075,
+				0.23003114759922028,
+				0.23003123700618744,
+				0.13921710848808289
 			],
 			"scale":[
-				0.9999996423721313,
 				0.9999998211860657,
-				0.9999995827674866
+				0.9999998211860657,
+				0.9999998807907104
 			],
 			"translation":[
 				0.26445794105529785,
@@ -141,14 +141,14 @@
 		{
 			"name":"Hem_L",
 			"rotation":[
-				-0.9864781498908997,
-				0.11549457162618637,
-				0.11549476534128189,
-				0.013521882705390453
+				-0.9854944348335266,
+				0.1195625364780426,
+				0.11956214159727097,
+				0.014505505561828613
 			],
 			"scale":[
-				0.9999963045120239,
-				0.9999995827674866,
+				1.0000072717666626,
+				1.0000003576278687,
 				1
 			],
 			"translation":[
@@ -160,14 +160,14 @@
 		{
 			"name":"Hem_R",
 			"rotation":[
-				-0.9864781498908997,
-				-0.11549457162618637,
-				-0.11549476534128189,
-				0.013521882705390453
+				-0.9854944348335266,
+				-0.1195625364780426,
+				-0.11956214159727097,
+				0.014505505561828613
 			],
 			"scale":[
-				0.9999963045120239,
-				0.9999995827674866,
+				1.0000072717666626,
+				1.0000003576278687,
 				1
 			],
 			"translation":[
@@ -1172,17 +1172,17 @@
 				{
 					"input":70,
 					"interpolation":"STEP",
-					"output":86
+					"output":83
 				},
 				{
 					"input":70,
 					"interpolation":"STEP",
-					"output":87
+					"output":86
 				},
 				{
 					"input":71,
 					"interpolation":"LINEAR",
-					"output":88
+					"output":87
 				},
 				{
 					"input":70,
@@ -1192,11 +1192,16 @@
 				{
 					"input":70,
 					"interpolation":"STEP",
-					"output":89
+					"output":88
 				},
 				{
 					"input":71,
 					"interpolation":"LINEAR",
+					"output":89
+				},
+				{
+					"input":70,
+					"interpolation":"STEP",
 					"output":90
 				},
 				{
@@ -1205,19 +1210,29 @@
 					"output":91
 				},
 				{
+					"input":71,
+					"interpolation":"LINEAR",
+					"output":92
+				},
+				{
 					"input":70,
 					"interpolation":"STEP",
-					"output":92
+					"output":57
+				},
+				{
+					"input":70,
+					"interpolation":"STEP",
+					"output":93
 				},
 				{
 					"input":71,
 					"interpolation":"LINEAR",
-					"output":93
+					"output":94
 				},
 				{
 					"input":70,
 					"interpolation":"STEP",
-					"output":94
+					"output":62
 				},
 				{
 					"input":70,
@@ -1240,14 +1255,14 @@
 					"output":98
 				},
 				{
-					"input":71,
-					"interpolation":"LINEAR",
+					"input":70,
+					"interpolation":"STEP",
 					"output":99
 				},
 				{
 					"input":70,
 					"interpolation":"STEP",
-					"output":97
+					"output":74
 				},
 				{
 					"input":70,
@@ -1272,22 +1287,7 @@
 				{
 					"input":70,
 					"interpolation":"STEP",
-					"output":103
-				},
-				{
-					"input":70,
-					"interpolation":"STEP",
-					"output":74
-				},
-				{
-					"input":70,
-					"interpolation":"STEP",
-					"output":104
-				},
-				{
-					"input":70,
-					"interpolation":"STEP",
-					"output":103
+					"output":101
 				},
 				{
 					"input":70,
@@ -1603,219 +1603,219 @@
 			"name":"Blink",
 			"samplers":[
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":40
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":41
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":42
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":43
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":41
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":42
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":44
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":41
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":42
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":45
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":46
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":47
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":48
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":49
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":50
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":51
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":52
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":50
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":53
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":54
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":47
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":55
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":56
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":57
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":58
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":59
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":57
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":60
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":61
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":62
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":63
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":64
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":62
 				},
 				{
-					"input":106,
+					"input":104,
 					"interpolation":"LINEAR",
-					"output":107
+					"output":105
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":66
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":42
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":67
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":68
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":42
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":69
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":68
 				},
 				{
-					"input":105,
+					"input":103,
 					"interpolation":"STEP",
 					"output":42
 				},
 				{
-					"input":106,
+					"input":104,
 					"interpolation":"LINEAR",
-					"output":108
+					"output":106
 				}
 			]
 		}
@@ -2043,7 +2043,7 @@
 			],
 			"min":[
 				-0.5074560046195984,
-				0.2213381975889206,
+				0.22406402230262756,
 				-0.5074560046195984
 			],
 			"type":"VEC3"
@@ -2077,14 +2077,14 @@
 			"componentType":5126,
 			"count":9602,
 			"max":[
-				0.5574557185173035,
-				1.3297854661941528,
-				0.5574557781219482
+				0.5554556846618652,
+				1.3277854919433594,
+				0.55545574426651
 			],
 			"min":[
-				-0.5574557185173035,
-				0.17179343104362488,
-				-0.5574557781219482
+				-0.5554556846618652,
+				0.17651018500328064,
+				-0.55545574426651
 			],
 			"type":"VEC3"
 		},
@@ -2125,11 +2125,11 @@
 			"max":[
 				0.16674815118312836,
 				0.8071971535682678,
-				0.4754740297794342
+				0.4754723906517029
 			],
 			"min":[
 				-0.16674815118312836,
-				0.6747209429740906,
+				0.6748083829879761,
 				0.44139304757118225
 			],
 			"type":"VEC3"
@@ -2164,13 +2164,13 @@
 			"count":322,
 			"max":[
 				0.027256831526756287,
-				0.06631982326507568,
+				0.06623238325119019,
 				0.011268705129623413
 			],
 			"min":[
 				-0.027256831526756287,
 				-0.03868633508682251,
-				-0.013368755578994751
+				-0.013365507125854492
 			],
 			"type":"VEC3"
 		},
@@ -2186,13 +2186,13 @@
 			"count":322,
 			"max":[
 				0.025221750140190125,
-				0.051465630531311035,
+				0.05137819051742554,
 				0.012680083513259888
 			],
 			"min":[
 				-0.025221750140190125,
 				-0.058145344257354736,
-				-0.012634307146072388
+				-0.01263400912284851
 			],
 			"type":"VEC3"
 		},
@@ -2209,11 +2209,11 @@
 			"max":[
 				0.028513260185718536,
 				0.011030197143554688,
-				0.0052297115325927734
+				0.005228698253631592
 			],
 			"min":[
 				-0.028513260185718536,
-				-0.011646687984466553,
+				-0.011533856391906738,
 				-0.010992765426635742
 			],
 			"type":"VEC3"
@@ -2230,13 +2230,13 @@
 			"count":322,
 			"max":[
 				0.017040006816387177,
-				0.02803194522857666,
+				0.027944505214691162,
 				0.010759174823760986
 			],
 			"min":[
 				-0.017072662711143494,
 				-0.052106261253356934,
-				-0.007322460412979126
+				-0.007322162389755249
 			],
 			"type":"VEC3"
 		},
@@ -2251,12 +2251,12 @@
 			"componentType":5126,
 			"count":322,
 			"max":[
-				0.02790282666683197,
-				0.015584290027618408,
-				0.008587658405303955
+				0.027902379631996155,
+				0.015582799911499023,
+				0.008585900068283081
 			],
 			"min":[
-				-0.02790282666683197,
+				-0.027902379631996155,
 				-0.03076547384262085,
 				-0.003812551498413086
 			],
@@ -2274,13 +2274,13 @@
 			"count":322,
 			"max":[
 				0.02569665014743805,
-				0.06540530920028687,
+				0.06531786918640137,
 				0.010963082313537598
 			],
 			"min":[
 				-0.02471598982810974,
 				-0.03809547424316406,
-				-0.013061970472335815
+				-0.013058722019195557
 			],
 			"type":"VEC3"
 		},
@@ -2296,13 +2296,13 @@
 			"count":322,
 			"max":[
 				0.017203621566295624,
-				0.047752976417541504,
+				0.04769718647003174,
 				0.01322898268699646
 			],
 			"min":[
 				-0.017203621566295624,
 				-0.05218237638473511,
-				-0.014112621545791626
+				-0.014112323522567749
 			],
 			"type":"VEC3"
 		},
@@ -2361,12 +2361,12 @@
 			"componentType":5126,
 			"count":449,
 			"max":[
-				0.2925749719142914,
+				0.292574942111969,
 				0.8680993318557739,
 				0.4867292046546936
 			],
 			"min":[
-				-0.2925749719142914,
+				-0.292574942111969,
 				0.6251201629638672,
 				0.3347504436969757
 			],
@@ -2705,26 +2705,26 @@
 		{
 			"bufferView":87,
 			"componentType":5126,
-			"count":2,
-			"type":"VEC3"
+			"count":49,
+			"type":"VEC4"
 		},
 		{
 			"bufferView":88,
 			"componentType":5126,
-			"count":49,
-			"type":"VEC4"
-		},
-		{
-			"bufferView":89,
-			"componentType":5126,
 			"count":2,
 			"type":"VEC3"
 		},
 		{
-			"bufferView":90,
+			"bufferView":89,
 			"componentType":5126,
 			"count":49,
 			"type":"VEC4"
+		},
+		{
+			"bufferView":90,
+			"componentType":5126,
+			"count":2,
+			"type":"VEC3"
 		},
 		{
 			"bufferView":91,
@@ -2735,20 +2735,20 @@
 		{
 			"bufferView":92,
 			"componentType":5126,
-			"count":2,
-			"type":"VEC3"
-		},
-		{
-			"bufferView":93,
-			"componentType":5126,
 			"count":49,
 			"type":"VEC4"
 		},
 		{
-			"bufferView":94,
+			"bufferView":93,
 			"componentType":5126,
 			"count":2,
 			"type":"VEC3"
+		},
+		{
+			"bufferView":94,
+			"componentType":5126,
+			"count":49,
+			"type":"VEC4"
 		},
 		{
 			"bufferView":95,
@@ -2777,7 +2777,7 @@
 		{
 			"bufferView":99,
 			"componentType":5126,
-			"count":49,
+			"count":2,
 			"type":"VEC4"
 		},
 		{
@@ -2802,46 +2802,34 @@
 			"bufferView":103,
 			"componentType":5126,
 			"count":2,
-			"type":"VEC4"
+			"max":[
+				0.5416666666666666
+			],
+			"min":[
+				0.041666666666666664
+			],
+			"type":"SCALAR"
 		},
 		{
 			"bufferView":104,
 			"componentType":5126,
-			"count":2,
-			"type":"VEC3"
+			"count":13,
+			"max":[
+				0.5416666666666666
+			],
+			"min":[
+				0.041666666666666664
+			],
+			"type":"SCALAR"
 		},
 		{
 			"bufferView":105,
 			"componentType":5126,
-			"count":2,
-			"max":[
-				0.5416666666666666
-			],
-			"min":[
-				0.041666666666666664
-			],
-			"type":"SCALAR"
-		},
-		{
-			"bufferView":106,
-			"componentType":5126,
-			"count":13,
-			"max":[
-				0.5416666666666666
-			],
-			"min":[
-				0.041666666666666664
-			],
-			"type":"SCALAR"
-		},
-		{
-			"bufferView":107,
-			"componentType":5126,
 			"count":13,
 			"type":"VEC3"
 		},
 		{
-			"bufferView":108,
+			"bufferView":106,
 			"componentType":5126,
 			"count":117,
 			"type":"SCALAR"
@@ -3323,23 +3311,23 @@
 		},
 		{
 			"buffer":0,
-			"byteLength":24,
+			"byteLength":784,
 			"byteOffset":1193752
 		},
 		{
 			"buffer":0,
-			"byteLength":784,
-			"byteOffset":1193776
+			"byteLength":24,
+			"byteOffset":1194536
 		},
 		{
 			"buffer":0,
-			"byteLength":24,
+			"byteLength":784,
 			"byteOffset":1194560
 		},
 		{
 			"buffer":0,
-			"byteLength":784,
-			"byteOffset":1194584
+			"byteLength":24,
+			"byteOffset":1195344
 		},
 		{
 			"buffer":0,
@@ -3348,93 +3336,83 @@
 		},
 		{
 			"buffer":0,
-			"byteLength":24,
+			"byteLength":784,
 			"byteOffset":1195392
 		},
 		{
 			"buffer":0,
-			"byteLength":784,
-			"byteOffset":1195416
+			"byteLength":24,
+			"byteOffset":1196176
 		},
 		{
 			"buffer":0,
-			"byteLength":24,
+			"byteLength":784,
 			"byteOffset":1196200
 		},
 		{
 			"buffer":0,
 			"byteLength":24,
-			"byteOffset":1196224
+			"byteOffset":1196984
 		},
 		{
 			"buffer":0,
 			"byteLength":784,
-			"byteOffset":1196248
+			"byteOffset":1197008
 		},
 		{
 			"buffer":0,
 			"byteLength":24,
-			"byteOffset":1197032
+			"byteOffset":1197792
 		},
 		{
 			"buffer":0,
 			"byteLength":24,
-			"byteOffset":1197056
-		},
-		{
-			"buffer":0,
-			"byteLength":784,
-			"byteOffset":1197080
-		},
-		{
-			"buffer":0,
-			"byteLength":24,
-			"byteOffset":1197864
+			"byteOffset":1197816
 		},
 		{
 			"buffer":0,
 			"byteLength":32,
-			"byteOffset":1197888
+			"byteOffset":1197840
 		},
 		{
 			"buffer":0,
 			"byteLength":24,
-			"byteOffset":1197920
+			"byteOffset":1197872
 		},
 		{
 			"buffer":0,
 			"byteLength":32,
-			"byteOffset":1197944
+			"byteOffset":1197896
 		},
 		{
 			"buffer":0,
 			"byteLength":24,
-			"byteOffset":1197976
+			"byteOffset":1197928
 		},
 		{
 			"buffer":0,
 			"byteLength":8,
-			"byteOffset":1198000
+			"byteOffset":1197952
 		},
 		{
 			"buffer":0,
 			"byteLength":52,
-			"byteOffset":1198008
+			"byteOffset":1197960
 		},
 		{
 			"buffer":0,
 			"byteLength":156,
-			"byteOffset":1198060
+			"byteOffset":1198012
 		},
 		{
 			"buffer":0,
 			"byteLength":468,
-			"byteOffset":1198216
+			"byteOffset":1198168
 		}
 	],
 	"buffers":[
 		{
-			"byteLength":1198684,
+			"byteLength":1198636,
 			"uri":"gs_ghost.bin"
 		}
 	]

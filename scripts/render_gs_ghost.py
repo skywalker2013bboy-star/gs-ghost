@@ -113,15 +113,19 @@ elif mode == "turntable":
         render_shot(OUT_DIR + f"/wip/tt_sprites/angle_{deg:03d}.png", loc, persp=True, lens=75, res_x=512, res_y=512, transparent=True)
 
 elif mode == "turntable_video":
-    # 96 frames at 24fps = 4.0s seamless loop (2 full 48-frame Idle_Float loops!)
+    # 72 frames at 18fps = 4.0s seamless loop (1.5x speed, 2 full Idle_Float cycles!)
+    try:
+        scene.eevee.taa_render_samples = 16
+    except Exception:
+        pass
     set_action("Idle_Float", 1)
     set_expression("Neutral")
     dist = 4.0
     elev = 0.88
     os.makedirs(OUT_DIR + "/wip/tt_video", exist_ok=True)
-    N_VID = 96
+    N_VID = 72
     for f in range(N_VID):
-        scene.frame_set(1 + (f % 48))
+        scene.frame_set(1 + int((f * 48 * 2) / N_VID) % 48)
         ang = (2.0 * math.pi * f) / N_VID
         loc = (dist * math.sin(ang), -dist * math.cos(ang), elev)
         render_shot(OUT_DIR + f"/wip/tt_video/frame_{f:03d}.png", loc, persp=True, lens=75, res_x=512, res_y=512, transparent=False)
